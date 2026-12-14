@@ -1,0 +1,52 @@
+{
+  "seeds": 10,
+  "policies": {
+    "strict": {
+      "mean_wait_s": {
+        "mean": 10.1623,
+        "approx_95_interval": [
+          9.7993,
+          10.5253
+        ]
+      },
+      "bot_share": {
+        "mean": 0.18,
+        "approx_95_interval": [
+          0.1701,
+          0.19
+        ]
+      },
+      "mean_human_skill_gap": {
+        "mean": 0.39,
+        "approx_95_interval": [
+          0.3782,
+          0.4018
+        ]
+      }
+    },
+    "relaxed": {
+      "mean_wait_s": {
+        "mean": 4.4394,
+        "approx_95_interval": [
+          4.2325,
+          4.6463
+        ]
+      },
+      "bot_share": {
+        "mean": 0.033,
+        "approx_95_interval": [
+          0.0266,
+          0.0394
+        ]
+      },
+      "mean_human_skill_gap": {
+        "mean": 0.4899,
+        "approx_95_interval": [
+          0.4763,
+          0.5035
+        ]
+      }
+    }
+  },
+  "note": "Approximate normal intervals across independent simulated seeds; descriptive only."
+}

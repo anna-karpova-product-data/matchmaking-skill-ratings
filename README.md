@@ -45,3 +45,4 @@ Use real event definitions and temporally separated training, validation and tes
 
 - Microsoft Research, [TrueSkill: A Bayesian Skill Rating System](https://www.microsoft.com/en-us/research/publication/trueskilltm-a-bayesian-skill-rating-system-2/).
 - Minka, Cleven and Zaykov, [TrueSkill 2: An improved Bayesian skill rating system](https://www.microsoft.com/en-us/research/publication/trueskill-2-improved-bayesian-skill-rating-system/).
+\n\n## Queue and bot policy simulation\n\nSee [QUEUE_STUDY.md](QUEUE_STUDY.md) for a separate synthetic study of wait time, bot usage and regional matching. It does not validate the rating algorithms.\n
